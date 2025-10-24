@@ -1,0 +1,72 @@
+From eqinfo-sea-report@gfz-potsdam.de  Mon Mar  5 22:00:50 2012
+Return-Path: <eqinfo-sea-report@gfz-potsdam.de>
+X-Original-To: pvjica@gridmt13.plume.bosai.go.jp
+Delivered-To: pvjica@gridmt13.plume.bosai.go.jp
+Received: from mail.bosai.go.jp (f1imal02.bosai.go.jp [158.203.20.153])
+	by gridmt13.plume.bosai.go.jp (Postfix) with ESMTP id A301B1DDC898
+	for <pvjica@gridmt13.plume.bosai.go.jp>; Mon,  5 Mar 2012 22:00:50 +0900 (JST)
+Received: from gridmt01.plume.bosai.go.jp (gridmt01.plume.bosai.go.jp [158.203.169.31])
+	by mail.bosai.go.jp (Postfix) with ESMTP id CEBAD1BF95A;
+	Mon,  5 Mar 2012 22:00:45 +0900 (JST)
+Received: from mail.bosai.go.jp (f1imal02.bosai.go.jp [158.203.20.153])
+	by gridmt01.plume.bosai.go.jp (8.13.1/8.13.1) with ESMTP id q25Ct4eX024731
+	for <isneqinfo@gridmt01.plume.bosai.go.jp>; Mon, 5 Mar 2012 21:55:04 +0900
+Received: by mail.bosai.go.jp (Postfix)
+	id A47911BF96A; Mon,  5 Mar 2012 21:55:04 +0900 (JST)
+Delivered-To: isneqinfo@bosai.go.jp
+Received: from f1oirn01.bosai.go.jp (f1oirn01.bosai.go.jp [158.203.31.117])
+	by mail.bosai.go.jp (Postfix) with ESMTP id 9E9631BF95A
+	for <isneqinfo@bosai.go.jp>; Mon,  5 Mar 2012 21:55:04 +0900 (JST)
+X-IronPort-Anti-Spam-Filtered: true
+X-IronPort-Anti-Spam-Result: AuYBAMm2VE+LEQP7mWdsb2JhbAApGrRWIgEBAQEBCAsLBxQnggUCNwwIAh4DDgEIAlADDSEhEwsFGASHZgsptxeKG4MggyIElT6PNINBgVw
+X-IronPort-AV: E=Sophos;i="4.73,533,1325430000"; 
+   d="scan'208";a="20492597"
+Received: from gfz-potsdam.de ([139.17.3.251])
+  by f1oirn01.bosai.go.jp with ESMTP; 05 Mar 2012 21:55:03 +0900
+X-ListServer: CommuniGate Pro LIST 5.4.2
+List-Unsubscribe: <mailto:eqinfo-sea-off@gfz-potsdam.de>
+List-ID: <eqinfo-sea.gfz-potsdam.de>
+Precedence: list
+Reply-To: <eqinfo-sea@gfz-potsdam.de>
+Sender: <eqinfo-sea@gfz-potsdam.de>
+Date: Mon, 05 Mar 2012 12:55:01 +0000
+From: "GFZ Earthquake Bulletin" <eqinfo-sea@gfz-potsdam.de>
+To: eqinfo-sea@gfz-potsdam.de
+X-Original-Message-ID: <4f54b7a5.QFiDTEOc3wy0mqBX%eqinfo@gfz-potsdam.de>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=us-ascii
+Message-ID: <list-7700243@cgp2.gfz-potsdam.de>
+Subject: GEOFON SEA alert: M 5.2, Banda Sea 
+
+ === Preliminary Earthquake Report ===
+
+
+ Region                    Banda Sea
+ Time                      2012-03-05 12:45:44 UTC
+ Magnitude                 5.2
+ Epicenter                 7.23 S 129.24 E
+ Depth                     154 km
+ 
+ Event-ID                  gfz2012enxl
+
+ This event has been reviewed by a seismologist.
+
+
+An e-mail alert for this event is sent only once. To examine later
+and more accurate estimates for the same event, please look at
+http://geofon.gfz-potsdam.de/eqinfo/event.php?id=gfz2012enxl&from=email
+
+You find all recent GEOFON alerts at http://geofon.gfz-potsdam.de/eqinfo/ .
+
+This service is a joint effort of all GEVN ("GEOFON Extended Virtual Network")
+partner networks (http://geofon.gfz-potsdam.de/eqinfo/gevn/).
+Please give proper credit!
+
+#############################################################
+This message is sent to you because you are subscribed to
+  the mailing list <eqinfo-sea@gfz-potsdam.de>.
+To unsubscribe, E-mail to: <eqinfo-sea-off@gfz-potsdam.de>
+To switch to the DIGEST mode, E-mail to <eqinfo-sea-digest@gfz-potsdam.de>
+To switch to the INDEX mode, E-mail to <eqinfo-sea-index@gfz-potsdam.de>
+Send administrative queries to  <eqinfo-sea-request@gfz-potsdam.de>
+

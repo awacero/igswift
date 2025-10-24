@@ -1,0 +1,75 @@
+From eqinfo-sea-report@gfz-potsdam.de  Tue Mar 27 06:17:49 2012
+Return-Path: <eqinfo-sea-report@gfz-potsdam.de>
+X-Original-To: pvjica@gridmt13.plume.bosai.go.jp
+Delivered-To: pvjica@gridmt13.plume.bosai.go.jp
+Received: from mail.bosai.go.jp (f1imal01.bosai.go.jp [158.203.20.152])
+	by gridmt13.plume.bosai.go.jp (Postfix) with ESMTP id B695A1DDC89B
+	for <pvjica@gridmt13.plume.bosai.go.jp>; Tue, 27 Mar 2012 06:17:47 +0900 (JST)
+Received: from gridmt01.plume.bosai.go.jp (gridmt01.plume.bosai.go.jp [158.203.169.31])
+	by mail.bosai.go.jp (Postfix) with ESMTP id 5A3832B7585;
+	Tue, 27 Mar 2012 06:17:41 +0900 (JST)
+Received: from mail.bosai.go.jp (f1imal02.bosai.go.jp [158.203.20.153])
+	by gridmt01.plume.bosai.go.jp (8.13.1/8.13.1) with ESMTP id q2QL8SrL014565
+	for <isneqinfo@gridmt01.plume.bosai.go.jp>; Tue, 27 Mar 2012 06:08:28 +0900
+Received: by mail.bosai.go.jp (Postfix)
+	id 350B81BF96A; Tue, 27 Mar 2012 06:08:28 +0900 (JST)
+Delivered-To: isneqinfo@bosai.go.jp
+Received: from f1oirn01.bosai.go.jp (f1oirn01.bosai.go.jp [158.203.31.117])
+	by mail.bosai.go.jp (Postfix) with ESMTP id 2C2631BF95A
+	for <isneqinfo@bosai.go.jp>; Tue, 27 Mar 2012 06:08:28 +0900 (JST)
+X-IronPort-Anti-Spam-Filtered: true
+X-IronPort-Anti-Spam-Result: Av8BAGfZcE+LEQP7mWdsb2JhbAAqGrg+IgEBAQEBCAsLBxQnghECNwwIAh4DDgEIAlADDSEhEwsFGASHaQspuHyKZ4MEgyQElWCBEY4+g0WBXA
+X-IronPort-AV: E=Sophos;i="4.75,322,1330873200"; 
+   d="scan'208";a="20628770"
+Received: from gfz-potsdam.de ([139.17.3.251])
+  by f1oirn01.bosai.go.jp with ESMTP; 27 Mar 2012 06:08:27 +0900
+X-ListServer: CommuniGate Pro LIST 5.4.2
+List-Unsubscribe: <mailto:eqinfo-sea-off@gfz-potsdam.de>
+List-ID: <eqinfo-sea.gfz-potsdam.de>
+Precedence: list
+Reply-To: <eqinfo-sea@gfz-potsdam.de>
+Sender: <eqinfo-sea@gfz-potsdam.de>
+Date: Mon, 26 Mar 2012 21:08:24 +0000
+From: "GFZ Earthquake Bulletin" <eqinfo-sea@gfz-potsdam.de>
+To: eqinfo-sea@gfz-potsdam.de
+X-Original-Message-ID: <4f70dac8.qV5+y9OaY2ZTNumk%eqinfo@gfz-potsdam.de>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=us-ascii
+Message-ID: <list-7907378@cgp2.gfz-potsdam.de>
+Subject: GEOFON SEA alert: M 5.0, Seram, Indonesia 
+
+ === Preliminary Earthquake Report ===
+
+
+ Region                    Seram, Indonesia
+ Time                      2012-03-26 21:02:22 UTC
+ Magnitude                 5.0
+ Epicenter                 3.97 S 130.43 E
+ Depth                     10 km
+ 
+ Event-ID                  gfz2012gaxk
+
+ Disclaimer:
+  This is an automatically generated report, i.e. this event has not
+  yet been reviewed by a seismologist. Automatically determined
+  earthquake locations may be erroneous.
+
+
+An e-mail alert for this event is sent only once. To examine later
+and more accurate estimates for the same event, please look at
+http://geofon.gfz-potsdam.de/eqinfo/event.php?id=gfz2012gaxk&from=email
+
+You find all recent GEOFON alerts at http://geofon.gfz-potsdam.de/eqinfo/ .
+
+This service is a joint effort of all GEVN ("GEOFON Extended Virtual Network")
+partner networks (http://geofon.gfz-potsdam.de/eqinfo/gevn/).
+Please give proper credit!
+
+#############################################################
+This message is sent to you because you are subscribed to
+  the mailing list <eqinfo-sea@gfz-potsdam.de>.
+To unsubscribe, E-mail to: <eqinfo-sea-off@gfz-potsdam.de>
+To switch to the DIGEST mode, E-mail to <eqinfo-sea-digest@gfz-potsdam.de>
+To switch to the INDEX mode, E-mail to <eqinfo-sea-index@gfz-potsdam.de>
+Send administrative queries to  <eqinfo-sea-request@gfz-potsdam.de>
+

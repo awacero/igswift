@@ -1,0 +1,75 @@
+From eqinfo-sea-report@gfz-potsdam.de  Mon Jan 16 19:38:29 2012
+Return-Path: <eqinfo-sea-report@gfz-potsdam.de>
+X-Original-To: pvjica@gridmt13.plume.bosai.go.jp
+Delivered-To: pvjica@gridmt13.plume.bosai.go.jp
+Received: from mail.bosai.go.jp (f1imal02.bosai.go.jp [158.203.20.153])
+	by gridmt13.plume.bosai.go.jp (Postfix) with ESMTP id 80C401DDC898
+	for <pvjica@gridmt13.plume.bosai.go.jp>; Mon, 16 Jan 2012 19:38:29 +0900 (JST)
+Received: from gridmt01.plume.bosai.go.jp (gridmt01.plume.bosai.go.jp [158.203.169.31])
+	by mail.bosai.go.jp (Postfix) with ESMTP id 0DFEA1BF95A;
+	Mon, 16 Jan 2012 19:38:29 +0900 (JST)
+Received: from mail.bosai.go.jp (f1imal02.bosai.go.jp [158.203.20.153])
+	by gridmt01.plume.bosai.go.jp (8.13.1/8.13.1) with ESMTP id q0GAX275032275
+	for <isneqinfo@gridmt01.plume.bosai.go.jp>; Mon, 16 Jan 2012 19:33:02 +0900
+Received: by mail.bosai.go.jp (Postfix)
+	id A7FEE1BF96A; Mon, 16 Jan 2012 19:32:57 +0900 (JST)
+Delivered-To: isneqinfo@bosai.go.jp
+Received: from f1oirn01.bosai.go.jp (f1oirn01.bosai.go.jp [158.203.31.117])
+	by mail.bosai.go.jp (Postfix) with ESMTP id 98F761BF95A
+	for <isneqinfo@bosai.go.jp>; Mon, 16 Jan 2012 19:32:57 +0900 (JST)
+X-IronPort-Anti-Spam-Filtered: true
+X-IronPort-Anti-Spam-Result: AnABAIv8E0+LEQP7mWdsb2JhbAAoGq01IgEBAQEBCAsLBxQlgXoCNwwIAh4DDgEIAlADDSEhEwsFGASHYSS0c4h7gxwElRGSQQ
+X-IronPort-AV: E=Sophos;i="4.71,517,1320591600"; 
+   d="scan'208";a="20136823"
+Received: from gfz-potsdam.de ([139.17.3.251])
+  by f1oirn01.bosai.go.jp with ESMTP; 16 Jan 2012 19:32:56 +0900
+X-ListServer: CommuniGate Pro LIST 5.4.2
+List-Unsubscribe: <mailto:eqinfo-sea-off@gfz-potsdam.de>
+List-ID: <eqinfo-sea.gfz-potsdam.de>
+Precedence: list
+Reply-To: <eqinfo-sea@gfz-potsdam.de>
+Sender: <eqinfo-sea@gfz-potsdam.de>
+Date: Mon, 16 Jan 2012 10:32:54 +0000
+From: "GFZ Earthquake Bulletin" <eqinfo-sea@gfz-potsdam.de>
+To: eqinfo-sea@gfz-potsdam.de
+X-Original-Message-ID: <4f13fcd6.8OHrgL9xrIYliX/u%eqinfo@gfz-potsdam.de>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=us-ascii
+Message-ID: <list-54578011@cgp1.gfz-potsdam.de>
+Subject: GEOFON SEA alert: M 5.3, Southern Molucca Sea 
+
+ === Preliminary Earthquake Report ===
+
+
+ Region                    Southern Molucca Sea
+ Time                      2012-01-16 10:26:44 UTC
+ Magnitude                 5.3
+ Epicenter                 0.17 S 125.54 E
+ Depth                     10 km
+ 
+ Event-ID                  gfz2012bcff
+
+ Disclaimer:
+  This is an automatically generated report, i.e. this event has not
+  yet been reviewed by a seismologist. Automatically determined
+  earthquake locations may be erroneous.
+
+
+An e-mail alert for this event is sent only once. To examine later
+and more accurate estimates for the same event, please look at
+http://geofon.gfz-potsdam.de/eqinfo/event.php?id=gfz2012bcff&from=email
+
+You find all recent GEOFON alerts at http://geofon.gfz-potsdam.de/eqinfo/ .
+
+This service is a joint effort of all GEVN ("GEOFON Extended Virtual Network")
+partner networks (http://geofon.gfz-potsdam.de/eqinfo/gevn/).
+Please give proper credit!
+
+#############################################################
+This message is sent to you because you are subscribed to
+  the mailing list <eqinfo-sea@gfz-potsdam.de>.
+To unsubscribe, E-mail to: <eqinfo-sea-off@gfz-potsdam.de>
+To switch to the DIGEST mode, E-mail to <eqinfo-sea-digest@gfz-potsdam.de>
+To switch to the INDEX mode, E-mail to <eqinfo-sea-index@gfz-potsdam.de>
+Send administrative queries to  <eqinfo-sea-request@gfz-potsdam.de>
+

@@ -1,0 +1,75 @@
+From eqinfo-sea-report@gfz-potsdam.de  Mon Jan  2 03:21:31 2012
+Return-Path: <eqinfo-sea-report@gfz-potsdam.de>
+X-Original-To: pvjica@gridmt13.plume.bosai.go.jp
+Delivered-To: pvjica@gridmt13.plume.bosai.go.jp
+Received: from mail.bosai.go.jp (f1imal02.bosai.go.jp [158.203.20.153])
+	by gridmt13.plume.bosai.go.jp (Postfix) with ESMTP id 0C9BF1DDC89B
+	for <pvjica@gridmt13.plume.bosai.go.jp>; Mon,  2 Jan 2012 03:21:31 +0900 (JST)
+Received: from gridmt01.plume.bosai.go.jp (gridmt01.plume.bosai.go.jp [158.203.169.31])
+	by mail.bosai.go.jp (Postfix) with ESMTP id 205271BF95A;
+	Mon,  2 Jan 2012 03:21:32 +0900 (JST)
+Received: from mail.bosai.go.jp (f1imal02.bosai.go.jp [158.203.20.153])
+	by gridmt01.plume.bosai.go.jp (8.13.1/8.13.1) with ESMTP id q01IG12Z003841
+	for <isneqinfo@gridmt01.plume.bosai.go.jp>; Mon, 2 Jan 2012 03:16:01 +0900
+Received: by mail.bosai.go.jp (Postfix)
+	id D1EA81BF96A; Mon,  2 Jan 2012 03:15:58 +0900 (JST)
+Delivered-To: isneqinfo@bosai.go.jp
+Received: from f1oirn01.bosai.go.jp (f1oirn01.bosai.go.jp [158.203.31.117])
+	by mail.bosai.go.jp (Postfix) with ESMTP id C93DA1BF95A
+	for <isneqinfo@bosai.go.jp>; Mon,  2 Jan 2012 03:15:58 +0900 (JST)
+X-IronPort-Anti-Spam-Filtered: true
+X-IronPort-Anti-Spam-Result: Aq8GAJihAE+LEQP7kWdsb2JhbAApGoIFqlEiAQEBARQmJYF6AjcMCAIeAw4BCAJQAw0hIRMLBRgEh2Ejs0mIdYMaBJUCkjQ
+X-IronPort-AV: E=Sophos;i="4.71,441,1320591600"; 
+   d="scan'208";a="20026611"
+Received: from gfz-potsdam.de ([139.17.3.251])
+  by f1oirn01.bosai.go.jp with ESMTP; 02 Jan 2012 03:15:57 +0900
+X-ListServer: CommuniGate Pro LIST 5.4.2
+List-Unsubscribe: <mailto:eqinfo-sea-off@gfz-potsdam.de>
+List-ID: <eqinfo-sea.gfz-potsdam.de>
+Precedence: list
+Reply-To: <eqinfo-sea@gfz-potsdam.de>
+Sender: <eqinfo-sea@gfz-potsdam.de>
+Date: Sun, 01 Jan 2012 18:15:55 +0000
+From: "GFZ Earthquake Bulletin" <eqinfo-sea@gfz-potsdam.de>
+To: eqinfo-sea@gfz-potsdam.de
+X-Original-Message-ID: <4f00a2db.VdKT0UyyB7aDh2K8%eqinfo@gfz-potsdam.de>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=us-ascii
+Message-ID: <list-7116414@cgp2.gfz-potsdam.de>
+Subject: GEOFON SEA alert: M 5.1, Northern Sumatra, Indonesia 
+
+ === Preliminary Earthquake Report ===
+
+
+ Region                    Northern Sumatra, Indonesia
+ Time                      2012-01-01 18:09:06 UTC
+ Magnitude                 5.1
+ Epicenter                 4.43 N 96.47 E
+ Depth                     10 km
+ 
+ Event-ID                  gfz2012abjy
+
+ Disclaimer:
+  This is an automatically generated report, i.e. this event has not
+  yet been reviewed by a seismologist. Automatically determined
+  earthquake locations may be erroneous.
+
+
+An e-mail alert for this event is sent only once. To examine later
+and more accurate estimates for the same event, please look at
+http://geofon.gfz-potsdam.de/eqinfo/event.php?id=gfz2012abjy&from=email
+
+You find all recent GEOFON alerts at http://geofon.gfz-potsdam.de/eqinfo/ .
+
+This service is a joint effort of all GEVN ("GEOFON Extended Virtual Network")
+partner networks (http://geofon.gfz-potsdam.de/eqinfo/gevn/).
+Please give proper credit!
+
+#############################################################
+This message is sent to you because you are subscribed to
+  the mailing list <eqinfo-sea@gfz-potsdam.de>.
+To unsubscribe, E-mail to: <eqinfo-sea-off@gfz-potsdam.de>
+To switch to the DIGEST mode, E-mail to <eqinfo-sea-digest@gfz-potsdam.de>
+To switch to the INDEX mode, E-mail to <eqinfo-sea-index@gfz-potsdam.de>
+Send administrative queries to  <eqinfo-sea-request@gfz-potsdam.de>
+

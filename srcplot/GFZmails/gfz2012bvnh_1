@@ -1,0 +1,75 @@
+From eqinfo-sea-report@gfz-potsdam.de  Fri Jan 27 09:22:42 2012
+Return-Path: <eqinfo-sea-report@gfz-potsdam.de>
+X-Original-To: pvjica@gridmt13.plume.bosai.go.jp
+Delivered-To: pvjica@gridmt13.plume.bosai.go.jp
+Received: from mail.bosai.go.jp (f1imal01.bosai.go.jp [158.203.20.152])
+	by gridmt13.plume.bosai.go.jp (Postfix) with ESMTP id 84EF01DDC898
+	for <pvjica@gridmt13.plume.bosai.go.jp>; Fri, 27 Jan 2012 09:22:42 +0900 (JST)
+Received: from gridmt01.plume.bosai.go.jp (gridmt01.plume.bosai.go.jp [158.203.169.31])
+	by mail.bosai.go.jp (Postfix) with ESMTP id 310332B7585;
+	Fri, 27 Jan 2012 09:22:41 +0900 (JST)
+Received: from mail.bosai.go.jp (f1imal01.bosai.go.jp [158.203.20.152])
+	by gridmt01.plume.bosai.go.jp (8.13.1/8.13.1) with ESMTP id q0R0KDu3006640
+	for <isneqinfo@gridmt01.plume.bosai.go.jp>; Fri, 27 Jan 2012 09:20:13 +0900
+Received: by mail.bosai.go.jp (Postfix)
+	id 7B9282B758E; Fri, 27 Jan 2012 09:20:06 +0900 (JST)
+Delivered-To: isneqinfo@bosai.go.jp
+Received: from f1oirn01.bosai.go.jp (f1oirn01.bosai.go.jp [158.203.31.117])
+	by mail.bosai.go.jp (Postfix) with ESMTP id 748F12B7585
+	for <isneqinfo@bosai.go.jp>; Fri, 27 Jan 2012 09:20:06 +0900 (JST)
+X-IronPort-Anti-Spam-Filtered: true
+X-IronPort-Anti-Spam-Result: AhIBAB/tIU+LEQP7mWdsb2JhbAAoGq5QIgEBAQEBCAsLBxQlgXoCNwwIAh4DDgEIAlADDSEhEwsFGASHYym3TYkGAgIFAgIDAQgDCgMLBQZJA4Q3ATKDHASVH5JR
+X-IronPort-AV: E=Sophos;i="4.71,576,1320591600"; 
+   d="scan'208";a="20224561"
+Received: from gfz-potsdam.de ([139.17.3.251])
+  by f1oirn01.bosai.go.jp with ESMTP; 27 Jan 2012 09:20:04 +0900
+X-ListServer: CommuniGate Pro LIST 5.4.2
+List-Unsubscribe: <mailto:eqinfo-sea-off@gfz-potsdam.de>
+List-ID: <eqinfo-sea.gfz-potsdam.de>
+Precedence: list
+Reply-To: <eqinfo-sea@gfz-potsdam.de>
+Sender: <eqinfo-sea@gfz-potsdam.de>
+Date: Fri, 27 Jan 2012 00:20:01 +0000
+From: "GFZ Earthquake Bulletin" <eqinfo-sea@gfz-potsdam.de>
+To: eqinfo-sea@gfz-potsdam.de
+X-Original-Message-ID: <4f21edb1.uGf9VBp1xoSX81s4%eqinfo@gfz-potsdam.de>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=us-ascii
+Message-ID: <list-7357111@cgp2.gfz-potsdam.de>
+Subject: GEOFON SEA alert: M 5.0, Near North Coast of Irian Jaya 
+
+ === Preliminary Earthquake Report ===
+
+
+ Region                    Near North Coast of Irian Jaya
+ Time                      2012-01-27 00:06:46 UTC
+ Magnitude                 5.0
+ Epicenter                 1.32 S 138.56 E
+ Depth                     10 km
+ 
+ Event-ID                  gfz2012bvnh
+
+ Disclaimer:
+  This is an automatically generated report, i.e. this event has not
+  yet been reviewed by a seismologist. Automatically determined
+  earthquake locations may be erroneous.
+
+
+An e-mail alert for this event is sent only once. To examine later
+and more accurate estimates for the same event, please look at
+http://geofon.gfz-potsdam.de/eqinfo/event.php?id=gfz2012bvnh&from=email
+
+You find all recent GEOFON alerts at http://geofon.gfz-potsdam.de/eqinfo/ .
+
+This service is a joint effort of all GEVN ("GEOFON Extended Virtual Network")
+partner networks (http://geofon.gfz-potsdam.de/eqinfo/gevn/).
+Please give proper credit!
+
+#############################################################
+This message is sent to you because you are subscribed to
+  the mailing list <eqinfo-sea@gfz-potsdam.de>.
+To unsubscribe, E-mail to: <eqinfo-sea-off@gfz-potsdam.de>
+To switch to the DIGEST mode, E-mail to <eqinfo-sea-digest@gfz-potsdam.de>
+To switch to the INDEX mode, E-mail to <eqinfo-sea-index@gfz-potsdam.de>
+Send administrative queries to  <eqinfo-sea-request@gfz-potsdam.de>
+

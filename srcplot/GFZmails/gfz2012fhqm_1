@@ -1,0 +1,72 @@
+From eqinfo-sea-report@gfz-potsdam.de  Fri Mar 16 17:07:54 2012
+Return-Path: <eqinfo-sea-report@gfz-potsdam.de>
+X-Original-To: pvjica@gridmt13.plume.bosai.go.jp
+Delivered-To: pvjica@gridmt13.plume.bosai.go.jp
+Received: from mail.bosai.go.jp (f1imal01.bosai.go.jp [158.203.20.152])
+	by gridmt13.plume.bosai.go.jp (Postfix) with ESMTP id 99C951DDC89A
+	for <pvjica@gridmt13.plume.bosai.go.jp>; Fri, 16 Mar 2012 17:07:53 +0900 (JST)
+Received: from gridmt01.plume.bosai.go.jp (gridmt01.plume.bosai.go.jp [158.203.169.31])
+	by mail.bosai.go.jp (Postfix) with ESMTP id 12FCA2B7585;
+	Fri, 16 Mar 2012 17:07:48 +0900 (JST)
+Received: from mail.bosai.go.jp (f1imal01.bosai.go.jp [158.203.20.152])
+	by gridmt01.plume.bosai.go.jp (8.13.1/8.13.1) with ESMTP id q2G87lG3032450
+	for <isneqinfo@gridmt01.plume.bosai.go.jp>; Fri, 16 Mar 2012 17:07:47 +0900
+Received: by mail.bosai.go.jp (Postfix)
+	id 6AC532B758E; Fri, 16 Mar 2012 17:07:47 +0900 (JST)
+Delivered-To: isneqinfo@bosai.go.jp
+Received: from f1oirn01.bosai.go.jp (f1oirn01.bosai.go.jp [158.203.31.117])
+	by mail.bosai.go.jp (Postfix) with ESMTP id 629CA2B7585
+	for <isneqinfo@bosai.go.jp>; Fri, 16 Mar 2012 17:07:47 +0900 (JST)
+X-IronPort-Anti-Spam-Filtered: true
+X-IronPort-Anti-Spam-Result: ApwBAI3zYk+LEQP7mWdsb2JhbAApGrYxIgEBAQEBCAsLBxQnghECNwwIAh4DDgEIAlADDSEhEwsFGASHaQspuT2KQoMVgyIElWKPSYNEgVw
+X-IronPort-AV: E=Sophos;i="4.73,597,1325430000"; 
+   d="scan'208";a="20569185"
+Received: from gfz-potsdam.de ([139.17.3.251])
+  by f1oirn01.bosai.go.jp with ESMTP; 16 Mar 2012 17:07:46 +0900
+X-ListServer: CommuniGate Pro LIST 5.4.2
+List-Unsubscribe: <mailto:eqinfo-sea-off@gfz-potsdam.de>
+List-ID: <eqinfo-sea.gfz-potsdam.de>
+Precedence: list
+Reply-To: <eqinfo-sea@gfz-potsdam.de>
+Sender: <eqinfo-sea@gfz-potsdam.de>
+Date: Fri, 16 Mar 2012 08:07:43 +0000
+From: "GFZ Earthquake Bulletin" <eqinfo-sea@gfz-potsdam.de>
+To: eqinfo-sea@gfz-potsdam.de
+X-Original-Message-ID: <4f62f4cf.XHo48LRyvMtn3cbN%eqinfo@gfz-potsdam.de>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=us-ascii
+Message-ID: <list-7809098@cgp2.gfz-potsdam.de>
+Subject: GEOFON SEA alert: M 6.0, Leyte, Philippines 
+
+ === Preliminary Earthquake Report ===
+
+
+ Region                    Leyte, Philippines
+ Time                      2012-03-16 07:58:04 UTC
+ Magnitude                 6.0
+ Epicenter                 10.05 N 125.68 E
+ Depth                     21 km
+ 
+ Event-ID                  gfz2012fhqm
+
+ This event has been reviewed by a seismologist.
+
+
+An e-mail alert for this event is sent only once. To examine later
+and more accurate estimates for the same event, please look at
+http://geofon.gfz-potsdam.de/eqinfo/event.php?id=gfz2012fhqm&from=email
+
+You find all recent GEOFON alerts at http://geofon.gfz-potsdam.de/eqinfo/ .
+
+This service is a joint effort of all GEVN ("GEOFON Extended Virtual Network")
+partner networks (http://geofon.gfz-potsdam.de/eqinfo/gevn/).
+Please give proper credit!
+
+#############################################################
+This message is sent to you because you are subscribed to
+  the mailing list <eqinfo-sea@gfz-potsdam.de>.
+To unsubscribe, E-mail to: <eqinfo-sea-off@gfz-potsdam.de>
+To switch to the DIGEST mode, E-mail to <eqinfo-sea-digest@gfz-potsdam.de>
+To switch to the INDEX mode, E-mail to <eqinfo-sea-index@gfz-potsdam.de>
+Send administrative queries to  <eqinfo-sea-request@gfz-potsdam.de>
+

@@ -1,0 +1,74 @@
+From MAILER-DAEMON  Fri Oct 24 13:52:25 2025
+Return-Path: <>
+X-Original-To: igjica@swift2.igepn.edu.ec
+Delivered-To: igjica@swift2.igepn.edu.ec
+Received: by swift2.igepn.edu.ec (Postfix)
+	id 0F1291160977; Fri, 24 Oct 2025 13:52:25 -0500 (ECT)
+Date: Fri, 24 Oct 2025 13:52:25 -0500 (ECT)
+From: MAILER-DAEMON@swift2.igepn.edu.ec (Mail Delivery System)
+Subject: Undelivered Mail Returned to Sender
+To: igjica@swift2.igepn.edu.ec
+Auto-Submitted: auto-replied
+MIME-Version: 1.0
+Content-Type: multipart/report; report-type=delivery-status;
+	boundary="09A5A1160975.1761331945/swift2.igepn.edu.ec"
+Message-Id: <20251024185225.0F1291160977@swift2.igepn.edu.ec>
+
+This is a MIME-encapsulated message.
+
+--09A5A1160975.1761331945/swift2.igepn.edu.ec
+Content-Description: Notification
+Content-Type: text/plain; charset=us-ascii
+
+This is the mail system at host swift2.igepn.edu.ec.
+
+I'm sorry to have to inform you that your message could not
+be delivered to one or more recipients. It's attached below.
+
+For further assistance, please send mail to postmaster.
+
+If you do so, please include this problem report. You can
+delete your own text from the attached returned message.
+
+                   The mail system
+
+<aplicaciones@srvpython.igepn.edu.ec> (expanded from <aplicaciones@srvpython>):
+    connect to srvpython.igepn.edu.ec[192.168.1.149]:25: No route to host
+
+--09A5A1160975.1761331945/swift2.igepn.edu.ec
+Content-Description: Delivery report
+Content-Type: message/delivery-status
+
+Reporting-MTA: dns; swift2.igepn.edu.ec
+X-Postfix-Queue-ID: 09A5A1160975
+X-Postfix-Sender: rfc822; igjica@swift2.igepn.edu.ec
+Arrival-Date: Sun, 19 Oct 2025 13:12:36 -0500 (ECT)
+
+Final-Recipient: rfc822; aplicaciones@srvpython.igepn.edu.ec
+Original-Recipient: rfc822; aplicaciones@srvpython
+Action: failed
+Status: 4.4.1
+Diagnostic-Code: X-Postfix; connect to
+    srvpython.igepn.edu.ec[192.168.1.149]:25: No route to host
+
+--09A5A1160975.1761331945/swift2.igepn.edu.ec
+Content-Description: Undelivered Message
+Content-Type: message/rfc822
+
+Return-Path: <igjica@swift2.igepn.edu.ec>
+Received: by swift2.igepn.edu.ec (Postfix, from userid 10001)
+	id 09A5A1160975; Sun, 19 Oct 2025 13:12:36 -0500 (ECT)
+Date: Sun, 19 Oct 2025 13:12:36 -0500
+To: aplicaciones@srvpython.igepn.edu.ec
+Subject: Report:M3.85_Colombia-Ecuador_Border_Region
+User-Agent: Heirloom mailx 12.5 7/5/10
+MIME-Version: 1.0
+Content-Type: text/plain; charset=us-ascii
+Content-Transfer-Encoding: 7bit
+Message-Id: <20251019181237.09A5A1160975@swift2.igepn.edu.ec>
+From: igjica@swift2.igepn.edu.ec (igjica)
+
+Date, Time: 2025-10-19 18:01:04
+Automatic inversion process failed.
+
+--09A5A1160975.1761331945/swift2.igepn.edu.ec--

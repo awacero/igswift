@@ -1,0 +1,75 @@
+From eqinfo-sea-report@gfz-potsdam.de  Sun Jan 15 01:43:16 2012
+Return-Path: <eqinfo-sea-report@gfz-potsdam.de>
+X-Original-To: pvjica@gridmt13.plume.bosai.go.jp
+Delivered-To: pvjica@gridmt13.plume.bosai.go.jp
+Received: from mail.bosai.go.jp (f1imal01.bosai.go.jp [158.203.20.152])
+	by gridmt13.plume.bosai.go.jp (Postfix) with ESMTP id 29B8D1DDC899
+	for <pvjica@gridmt13.plume.bosai.go.jp>; Sun, 15 Jan 2012 01:43:16 +0900 (JST)
+Received: from gridmt01.plume.bosai.go.jp (gridmt01.plume.bosai.go.jp [158.203.169.31])
+	by mail.bosai.go.jp (Postfix) with ESMTP id D8C562B7585;
+	Sun, 15 Jan 2012 01:43:15 +0900 (JST)
+Received: from mail.bosai.go.jp (f1imal01.bosai.go.jp [158.203.20.152])
+	by gridmt01.plume.bosai.go.jp (8.13.1/8.13.1) with ESMTP id q0EGhJPi008425
+	for <isneqinfo@gridmt01.plume.bosai.go.jp>; Sun, 15 Jan 2012 01:43:20 +0900
+Received: by mail.bosai.go.jp (Postfix)
+	id 3CC3E2B758E; Sun, 15 Jan 2012 01:43:15 +0900 (JST)
+Delivered-To: isneqinfo@bosai.go.jp
+Received: from f1oirn01.bosai.go.jp (f1oirn01.bosai.go.jp [158.203.31.117])
+	by mail.bosai.go.jp (Postfix) with ESMTP id 3555D2B7585
+	for <isneqinfo@bosai.go.jp>; Sun, 15 Jan 2012 01:43:15 +0900 (JST)
+X-IronPort-Anti-Spam-Filtered: true
+X-IronPort-Anti-Spam-Result: AmUBAAewEU+LEQP7mWdsb2JhbAAoGq02IgEBAQEBCAsLGyWBegI3DAgCHgMOAQgCUAMNISETCwUYBIdhJLVeiHuDHASVEZJB
+X-IronPort-AV: E=Sophos;i="4.71,510,1320591600"; 
+   d="scan'208";a="20121017"
+Received: from gfz-potsdam.de ([139.17.3.251])
+  by f1oirn01.bosai.go.jp with ESMTP; 15 Jan 2012 01:43:14 +0900
+X-ListServer: CommuniGate Pro LIST 5.4.2
+List-Unsubscribe: <mailto:eqinfo-sea-off@gfz-potsdam.de>
+List-ID: <eqinfo-sea.gfz-potsdam.de>
+Precedence: list
+Reply-To: <eqinfo-sea@gfz-potsdam.de>
+Sender: <eqinfo-sea@gfz-potsdam.de>
+Date: Sat, 14 Jan 2012 16:43:11 +0000
+From: "GFZ Earthquake Bulletin" <eqinfo-sea@gfz-potsdam.de>
+To: eqinfo-sea@gfz-potsdam.de
+X-Original-Message-ID: <4f11b09f.ODDnHt5gPW2yCVya%eqinfo@gfz-potsdam.de>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=us-ascii
+Message-ID: <list-54543581@cgp1.gfz-potsdam.de>
+Subject: GEOFON SEA alert: M 5.3, Philippine Islands Region 
+
+ === Preliminary Earthquake Report ===
+
+
+ Region                    Philippine Islands Region
+ Time                      2012-01-14 16:36:22 UTC
+ Magnitude                 5.3
+ Epicenter                 19.25 N 121.10 E
+ Depth                     10 km
+ 
+ Event-ID                  gfz2012azai
+
+ Disclaimer:
+  This is an automatically generated report, i.e. this event has not
+  yet been reviewed by a seismologist. Automatically determined
+  earthquake locations may be erroneous.
+
+
+An e-mail alert for this event is sent only once. To examine later
+and more accurate estimates for the same event, please look at
+http://geofon.gfz-potsdam.de/eqinfo/event.php?id=gfz2012azai&from=email
+
+You find all recent GEOFON alerts at http://geofon.gfz-potsdam.de/eqinfo/ .
+
+This service is a joint effort of all GEVN ("GEOFON Extended Virtual Network")
+partner networks (http://geofon.gfz-potsdam.de/eqinfo/gevn/).
+Please give proper credit!
+
+#############################################################
+This message is sent to you because you are subscribed to
+  the mailing list <eqinfo-sea@gfz-potsdam.de>.
+To unsubscribe, E-mail to: <eqinfo-sea-off@gfz-potsdam.de>
+To switch to the DIGEST mode, E-mail to <eqinfo-sea-digest@gfz-potsdam.de>
+To switch to the INDEX mode, E-mail to <eqinfo-sea-index@gfz-potsdam.de>
+Send administrative queries to  <eqinfo-sea-request@gfz-potsdam.de>
+

@@ -1,0 +1,75 @@
+From eqinfo-sea-report@gfz-potsdam.de  Sat Feb  4 22:15:52 2012
+Return-Path: <eqinfo-sea-report@gfz-potsdam.de>
+X-Original-To: pvjica@gridmt13.plume.bosai.go.jp
+Delivered-To: pvjica@gridmt13.plume.bosai.go.jp
+Received: from mail.bosai.go.jp (f1imal01.bosai.go.jp [158.203.20.152])
+	by gridmt13.plume.bosai.go.jp (Postfix) with ESMTP id E79191DDC898
+	for <pvjica@gridmt13.plume.bosai.go.jp>; Sat,  4 Feb 2012 22:15:51 +0900 (JST)
+Received: from gridmt01.plume.bosai.go.jp (gridmt01.plume.bosai.go.jp [158.203.169.31])
+	by mail.bosai.go.jp (Postfix) with ESMTP id 014D82B757B;
+	Sat,  4 Feb 2012 22:15:50 +0900 (JST)
+Received: from mail.bosai.go.jp (f1imal02.bosai.go.jp [158.203.20.153])
+	by gridmt01.plume.bosai.go.jp (8.13.1/8.13.1) with ESMTP id q14DFvkK014936
+	for <isneqinfo@gridmt01.plume.bosai.go.jp>; Sat, 4 Feb 2012 22:15:57 +0900
+Received: by mail.bosai.go.jp (Postfix)
+	id 55C301BF96A; Sat,  4 Feb 2012 22:15:49 +0900 (JST)
+Delivered-To: isneqinfo@bosai.go.jp
+Received: from f1oirn01.bosai.go.jp (f1oirn01.bosai.go.jp [158.203.31.117])
+	by mail.bosai.go.jp (Postfix) with ESMTP id 4C3AB1BF968
+	for <isneqinfo@bosai.go.jp>; Sat,  4 Feb 2012 22:15:49 +0900 (JST)
+X-IronPort-Anti-Spam-Filtered: true
+X-IronPort-Anti-Spam-Result: AnMBAAEvLU+LEQP7mWdsb2JhbAApGq8qIgEBAQEBCAsLBxQlgXoCNwwIAh4DDgEIAlADDSEhEwsFGASHZCm4EItTBwECAQMBCAICCQUMBwYBR4QmPIMcBJUojxyDPw
+X-IronPort-AV: E=Sophos;i="4.73,356,1325430000"; 
+   d="scan'208";a="20307770"
+Received: from gfz-potsdam.de ([139.17.3.251])
+  by f1oirn01.bosai.go.jp with ESMTP; 04 Feb 2012 22:15:48 +0900
+X-ListServer: CommuniGate Pro LIST 5.4.2
+List-Unsubscribe: <mailto:eqinfo-sea-off@gfz-potsdam.de>
+List-ID: <eqinfo-sea.gfz-potsdam.de>
+Precedence: list
+Reply-To: <eqinfo-sea@gfz-potsdam.de>
+Sender: <eqinfo-sea@gfz-potsdam.de>
+Date: Sat, 04 Feb 2012 13:15:45 +0000
+From: "GFZ Earthquake Bulletin" <eqinfo-sea@gfz-potsdam.de>
+To: eqinfo-sea@gfz-potsdam.de
+X-Original-Message-ID: <4f2d2f81.7gLx8ODWBH+B+jPP%eqinfo@gfz-potsdam.de>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=us-ascii
+Message-ID: <list-54973297@cgp1.gfz-potsdam.de>
+Subject: GEOFON SEA alert: M 5.4, Samar, Philippines 
+
+ === Preliminary Earthquake Report ===
+
+
+ Region                    Samar, Philippines
+ Time                      2012-02-04 13:09:27 UTC
+ Magnitude                 5.4
+ Epicenter                 12.25 N 125.32 E
+ Depth                     10 km
+ 
+ Event-ID                  gfz2012cldd
+
+ Disclaimer:
+  This is an automatically generated report, i.e. this event has not
+  yet been reviewed by a seismologist. Automatically determined
+  earthquake locations may be erroneous.
+
+
+An e-mail alert for this event is sent only once. To examine later
+and more accurate estimates for the same event, please look at
+http://geofon.gfz-potsdam.de/eqinfo/event.php?id=gfz2012cldd&from=email
+
+You find all recent GEOFON alerts at http://geofon.gfz-potsdam.de/eqinfo/ .
+
+This service is a joint effort of all GEVN ("GEOFON Extended Virtual Network")
+partner networks (http://geofon.gfz-potsdam.de/eqinfo/gevn/).
+Please give proper credit!
+
+#############################################################
+This message is sent to you because you are subscribed to
+  the mailing list <eqinfo-sea@gfz-potsdam.de>.
+To unsubscribe, E-mail to: <eqinfo-sea-off@gfz-potsdam.de>
+To switch to the DIGEST mode, E-mail to <eqinfo-sea-digest@gfz-potsdam.de>
+To switch to the INDEX mode, E-mail to <eqinfo-sea-index@gfz-potsdam.de>
+Send administrative queries to  <eqinfo-sea-request@gfz-potsdam.de>
+
